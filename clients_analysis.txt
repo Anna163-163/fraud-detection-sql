@@ -1,0 +1,18 @@
+SELECT client_id, AVG(amount) AS total_amount 
+FROM analytics.transactions 
+GROUP BY client_id;
+
+
+SELECT client_id, SUM(amount) AS total_amount 
+FROM analytics.transactions 
+GROUP BY client_id;
+
+SELECT client_id, AVG(amount) AS total_amount 
+FROM analytics.transactions 
+GROUP BY client_id;
+
+
+SELECT client_id, SUM(amount) AS total_amount 
+FROM analytics.transactions 
+GROUP BY client_id;
+
